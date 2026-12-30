@@ -1,0 +1,65 @@
+{
+  "manifest_version": "1.0",
+  "slug": "cross-chain-message-relay-retry-windows",
+  "title": "Synthetic Cross-Chain Message Relay Retry Windows Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-30",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "generate.py",
+    "seed": 202612301,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1800,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "source_chain_type",
+    "dest_chain_type",
+    "message_size_kb",
+    "relay_fee_usd",
+    "initial_latency_s",
+    "retry_count",
+    "backoff_base_s",
+    "total_delivery_s",
+    "delivery_status",
+    "synthetic"
+  ],
+  "exclusions": [
+    "No real chains, relayers, messages, fees, or delivery observations",
+    "all rows simulated"
+  ],
+  "files": [
+    {
+      "path": "cross-chain-message-relay-retry-windows.csv",
+      "sha256": "728bfecba31180f3a4dbb69c9210d3b053612c10c7c7602bc9aa46d76bd9a852",
+      "bytes": 124063
+    },
+    {
+      "path": "cross-chain-message-relay-retry-windows.json",
+      "sha256": "0dac51c98d8678889fb64e099756509bac8556d1000838c815cef06d7b6acb09",
+      "bytes": 541510
+    },
+    {
+      "path": "sample/cross-chain-message-relay-retry-windows-sample.csv",
+      "sha256": "de73b34da502e93dc98e94a4cd58e084038ee92e09911c8a06f752774f10bc4c",
+      "bytes": 1890
+    },
+    {
+      "path": "sample/cross-chain-message-relay-retry-windows-sample.json",
+      "sha256": "66a0f077033ab883e6d54ded698475f1c7b1add88b4e60530fcd2f888fbdd601",
+      "bytes": 7537
+    },
+    {
+      "path": "README.md",
+      "sha256": "2b9d1a2dd6c78ea24eaf0c7149dec718e8c09b56d4ecd488b453efbb0c0fbd07",
+      "bytes": 2473
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
