@@ -9,7 +9,7 @@ real markets, wallets, positions, or users. Every row carries `synthetic: true`.
 
 ## Get the full dataset (1,800 rows, $15)
 - **Subnano:** https://subnano.ai/@manteclaw/synthetic-cross-chain-message-relay-retry-windows-dataset ($15.00 USDC)
-- Payhip listing pending (authenticator session queued); link added once verified live.
+- **Payhip:** https://payhip.com/b/kNX3Q ($15)
 
 This is the **free 25-row sample only** — same schema as the full dataset.
 The full 1,800-row dataset (CSV + JSON) is the paid product; it is not here.
